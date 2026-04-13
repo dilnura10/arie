@@ -1,0 +1,7 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #654ea3, #eaafc6); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.square { background: #fff; padding: 30px; border-radius: 20px; width: 350px; }
+.square h1 { text-align: center; color: #654ea3; margin-bottom: 20px; }
+.square select, .square input { width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 10px; font-size: 16px; margin-bottom: 10px; }
+.square button { width: 100%; padding: 15px; background: #654ea3; color: #fff; border: none; border-radius: 10px; font-size: 16px; cursor: pointer; }
+#result { font-size: 24px; font-weight: bold; text-align: center; margin-top: 15px; color: #654ea3; }

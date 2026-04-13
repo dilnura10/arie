@@ -1,0 +1,3 @@
+const inputs = { kvadrat: '<input id="a" placeholder="Tomon">', aylana: '<input id="r" placeholder="Radius">', uchburchak: '<input id="a" placeholder="Asos"><input id="h" placeholder="Balandlik">' };
+document.getElementById('shape').onchange = function() { document.getElementById('inputs').innerHTML = inputs[this.value] || ''; };
+function calc() { const s = document.getElementById('shape').value; let r; if (s === 'kvadrat') r = document.getElementById('a').value ** 2; if (s === 'aylana') r = 3.14 * document.getElementById('r').value ** 2; if (s === 'uchburchak') r = 0.5 * document.getElementById('a').value * document.getElementById('h').value; document.getElementById('result').textContent = r ? 'Yuza: ' + r : ''; }
